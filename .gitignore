@@ -1,0 +1,9 @@
+# Model weights (too large for GitHub free tier)
+*.gguf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git configuration
+.git/
